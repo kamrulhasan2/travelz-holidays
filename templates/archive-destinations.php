@@ -13,25 +13,12 @@ get_header();
 
 $tzh_terms = TZH_Term_Meta::ordered( TZH_Package::TAX_DESTINATION, true );
 
-$tzh_eyebrow  = (string) TZH_Settings::get( 'archive_eyebrow', __( 'Curated for Bangladeshi travelers', 'travelz-holidays' ) );
-$tzh_title    = (string) TZH_Settings::get( 'archive_title', __( 'Explore Holiday Packages', 'travelz-holidays' ) );
-$tzh_subtitle = (string) TZH_Settings::get( 'archive_subtitle', __( 'Handpicked destinations, unforgettable journeys.', 'travelz-holidays' ) );
+$tzh_title = (string) TZH_Settings::get( 'archive_title', __( 'Explore Holiday Packages', 'travelz-holidays' ) );
 ?>
 <div id="tz-app">
 	<section class="tz-section tz-wrap tz-fade-in">
 		<header class="tz-archive-head">
-			<?php if ( '' !== $tzh_eyebrow ) : ?>
-				<span class="tz-badge tz-badge--soft">
-					<?php echo tzh_icon( 'sparkles' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- Built from a fixed sprite id. ?>
-					<?php echo esc_html( $tzh_eyebrow ); ?>
-				</span>
-			<?php endif; ?>
-
-			<h1 class="tz-title"><?php echo esc_html( $tzh_title ); ?></h1>
-
-			<?php if ( '' !== $tzh_subtitle ) : ?>
-				<p class="tz-lede"><?php echo esc_html( $tzh_subtitle ); ?></p>
-			<?php endif; ?>
+			<h1 class="tz-title tz-title--hero"><?php echo esc_html( $tzh_title ); ?></h1>
 		</header>
 
 		<?php if ( $tzh_terms ) : ?>

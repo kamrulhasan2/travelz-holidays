@@ -149,9 +149,8 @@ $tzh_lines = static function ( $value ): string {
 				<tbody>
 				<?php
 				$tzh_copy = array(
-					'archive_eyebrow'  => __( 'Eyebrow badge', 'travelz-holidays' ),
 					'archive_title'    => __( 'Heading', 'travelz-holidays' ),
-					'archive_subtitle' => __( 'Subheading', 'travelz-holidays' ),
+					'archive_subtitle' => __( 'Short description', 'travelz-holidays' ),
 				);
 
 				foreach ( $tzh_copy as $tzh_key => $tzh_label ) :
@@ -163,6 +162,9 @@ $tzh_lines = static function ( $value ): string {
 							<input type="text" id="<?php echo esc_attr( $tzh_id ); ?>" class="regular-text"
 								name="<?php echo esc_attr( $tzh_name( $tzh_key ) ); ?>"
 								value="<?php echo esc_attr( (string) $values[ $tzh_key ] ); ?>" />
+							<?php if ( 'archive_subtitle' === $tzh_key ) : ?>
+								<p class="description"><?php esc_html_e( 'Not shown under the heading. Used as the search-engine (SEO) description and as the intro on the all-packages list.', 'travelz-holidays' ); ?></p>
+							<?php endif; ?>
 						</td>
 					</tr>
 				<?php endforeach; ?>

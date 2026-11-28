@@ -1576,6 +1576,30 @@
 	text-align: center;
 }
 
+/* Big catalogue heading with a short brand-colour line under it. */
+#tz-app .tz-archive-head .tz-title--hero {
+	position: relative;
+	margin: 0;
+	padding-bottom: 20px;
+	font-size: clamp(2.25rem, 5.5vw, 3.75rem);
+	font-weight: 800;
+	line-height: 1.1;
+	letter-spacing: -0.03em;
+	color: var(--tz-foreground);
+}
+
+#tz-app .tz-archive-head .tz-title--hero::after {
+	content: "";
+	position: absolute;
+	left: 50%;
+	bottom: 0;
+	width: 80px;
+	height: 4px;
+	border-radius: var(--tz-radius-pill);
+	transform: translateX(-50%);
+	background: linear-gradient(90deg, var(--tz-primary), var(--tz-sunset-from));
+}
+
 #tz-app .tz-dest__img--empty {
 	position: absolute;
 	inset: 0;

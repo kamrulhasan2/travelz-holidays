@@ -87,7 +87,7 @@ class TZH_Settings_Page {
 			$clean[ $key ] = $this->lines( $input[ $key ] ?? '' );
 		}
 
-		foreach ( array( 'archive_eyebrow', 'archive_title', 'archive_subtitle' ) as $key ) {
+		foreach ( array( 'archive_title', 'archive_subtitle' ) as $key ) {
 			$clean[ $key ] = sanitize_text_field( (string) ( $input[ $key ] ?? '' ) );
 		}
 
